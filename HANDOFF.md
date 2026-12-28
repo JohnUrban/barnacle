@@ -1,8 +1,34 @@
 # HANDOFF — Bay Ave Barnacle
 
-**Snapshot · 2026-11-27 · Production v0.10.6.** Start with the
+**Snapshot · 2026-12-28 09:15 EST · Production v0.10.6.** Start with the
 [merged audit](audits/2026-11-26-a1/02-merged-audit-sounding.md) for defects
 and BACKLOG OPEN LOOPS for decisions. Read PLAYBOOK first for field support.
+Everything below the two 2026-12-28 sections is carried forward from the
+2026-11-27 snapshot and was not re-verified on 2026-12-28.
+
+## 2026-12-28: flood in progress at snapshot time (outcome unrecorded)
+
+- A Coastal Flood product and a Flood Watch are active. Production calls
+  the 11:05 EST tide severe at 8.3 ft MLLW in the per-tide table (NWS surge
+  +3.2 ft); the water curve in the same forecast.json peaks at 7.41 ft MLLW.
+  Sandy Hook read 6.295 ft MLLW at 09:00 EST, rising (preliminary, pulled
+  09:06 EST). No owner report had been received at snapshot time.
+- Unreviewed finding: the 08:29 EST nowcast run (commit 6f1e9335c) used a
+  bay level of 4.899 ft NAVD88 marked "observed" (7.72 ft MLLW) and published
+  17.4 in on the street, SEVERE. NOAA's series, pulled 09:06 EST, shows
+  5.435–5.537 ft MLLW for 08:24–08:30. The run before it used the stale-gauge
+  fallback. The ntfy imminent stamp is 13:31:17Z, 99 s after that run
+  `[INFERRED]` that the run triggered it. 17.4 in remained the stored day max
+  at 09:03 EST. Cause unconfirmed; it matches the audit's gauge-anchor item.
+- December has no field record: alert state shows severe-tide calls for
+  2026-12-24 07:25 and 2026-12-25 08:18 EST and ntfy imminent stamps on
+  2026-12-15 and 2026-12-24. The newest observation folder is 2026-11-26.
+
+## 2026-12-28: owner inbox
+
+`inbox/` is John's drop folder. Only its README is tracked. Agents list it
+on startup and move each drop to its home (AGENTS.md "The inbox").
+It was empty at snapshot time.
 
 ## Audit and operations
 

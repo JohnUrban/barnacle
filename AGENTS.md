@@ -10,7 +10,8 @@ trade-offs, not tutorials; the barnacle mascot voice is intentional).
 
 **Read order (cold start):** this file → `HANDOFF.md` (2-minute
 snapshot) → `audits/` (an open report with no independent reply is a
-live obligation) → `BACKLOG.md` OPEN LOOPS. On a flood event:
+live obligation) → `BACKLOG.md` OPEN LOOPS → list `inbox/` (drops
+waiting to be filed). On a flood event:
 `PLAYBOOK.md` first. After any context compaction: reread this file.
 
 ## Hard rules
@@ -163,6 +164,26 @@ evidence; don't over-caveat; don't oversell. His field observations
 are data — log them immediately, verbatim where possible.
 Each distinct episode gets a stable date-scoped ID and `eNN/` home; preserve
 storm aliases and original paths. See PLAYBOOK and `assets/observations/EPISODES.md`.
+
+## The inbox
+
+John drops files for agents in `inbox/` (John, 2026-12-28): photos,
+notes, screenshots, exports, unnamed and unsorted. Only its
+`README.md` is tracked; `.gitignore` keeps every drop out of the
+public repo until an agent has read and filed it.
+
+- On startup, and whenever John mentions a drop, list `inbox/`.
+  Anything there besides the README is waiting to be filed.
+- File a drop by MOVING it unchanged (`mv`) to its home, then tell
+  John where it went. Event notes and photos go to the episode home
+  (`assets/observations/YYYY-MM-DD/eNN/`; owner notes byte-for-byte
+  under `rawnotes/`). Photos follow rule 9 before any commit.
+- Never delete a drop: it may be John's only copy. Never
+  `git add -f` anything under `inbox/`, and never `git clean -x` in
+  this checkout.
+- ASK John when a drop has no clear home or should not be public.
+  Until he answers it stays in the inbox and is named in HANDOFF.
+- The inbox exists only in the main checkout, not in worktrees.
 
 ## Living-documents registry (a change isn't done until these reflect it)
 
