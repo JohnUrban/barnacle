@@ -15,6 +15,21 @@
    "recorded_by": "Claude Fable 5.1 (Curlew)",
    "note": "Recorded on the review branch audit/2026-09-27-a1-reply at ~21:45Z on 2026-09-27; not live at recording. Until the branch merges, the published nowcast and the public 'so far today' line keep showing this value for the day it belongs to; the local-midnight rollover retires it from the line regardless. Record the actual cutover (merge time or rollover) here when observed.",
    "cutover": "Merged to main in c2569c07a at 2026-09-28T02:47:16Z (Codex round 11 approval); GitHub Pages served the new code by 02:50Z with the public 'so far today' line reading MEASURED +25.2 in at 09:44. At write time (02:55Z) the latest published nowcast was still the pre-merge run 2026-09-28T02:38:13Z (day max 39.0 @ 2026-09-27T06:40:00Z); the first post-merge nowcast run will apply the rejection. The line's local-midnight rollover (04:00Z) retires the value regardless."
+  },
+  {
+   "day_local": "2026-12-28",
+   "day_max_utc": "2026-12-28T13:29:38Z",
+   "day_max_street_in": 17.4,
+   "reason": "Modeled street maximum driven by a bay input of 4.899 ft NAVD88 stamped 'observed' at 08:29 local (7.719 ft MLLW, the Sandy Hook value served for 08:24 after a 36-minute gap in the feed). NOAA's series pulled at 09:24 local has 5.435 ft MLLW for 08:24 and 5.537 for 08:30, about 2.2 ft lower; the nowcast runs either side published +0.0 in (13:22Z) and inactive (13:37Z). Not a street measurement: the owner saw water about level with the curb on his side at about 08:30.",
+   "evidence": [
+    "git history of docs/nowcast.json: 0ffb329d4, 6f1e9335c, 6016ffe4b",
+    "docs/forecast.json at 1119db360 and d6d4db279 (live_gauge_24h tail: 08:24 7.719, 08:30 8.263)",
+    "assets/observations/2026-12-28/README.md (Bad gauge readings)",
+    "assets/observations/2026-12-28/surfaces/20261228-barnacle-artifacts-1-widget.jpeg (the value on the widget at 08:51)"
+   ],
+   "recorded_utc": "2026-12-28T14:36:25Z",
+   "recorded_by": "Claude Fable 5.2",
+   "note": "Owner approved the rejection at 09:33 EST on 2026-12-28. Recorded on main during the event; the published nowcast and the 'so far today' line keep the value until the first nowcast run after this commit. Cutover not yet verified at recording."
   }
  ],
  "cutover_verifications": [

@@ -165,6 +165,35 @@ are data — log them immediately, verbatim where possible.
 Each distinct episode gets a stable date-scoped ID and `eNN/` home; preserve
 storm aliases and original paths. See PLAYBOOK and `assets/observations/EPISODES.md`.
 
+## Site orientation (know this before reading any report)
+
+The intersection is Bay Ave × Central Ave. John names places by compass
+corner, by landmark, or as "my side"; these are the same things:
+
+| Corner | Landmark | Side of Bay Ave |
+|---|---|---|
+| NE | John's house (342 Bay): "home grate", lawn step, porch | north, "my side" |
+| NW | across Central from the house (no landmark named yet) | north |
+| SE | the VFW ("VFW grate") | south, "the other side" |
+| SW | the parking lot, diagonal from the house | south |
+
+Each corner has a grate (`grate_NE` …). SW (3.52 ft NAVD88) and SE
+(3.60) are the lowest; NE and NW are 3.80. Central Ave separates east
+(NE, SE) from west (NW, SW). Elevations: `model/elevations.md`; plan
+positions: `assets/map_points.csv`.
+
+**Which side floods first names the pathway** (John; first recorded
+2026-07-06, restated 2026-12-28). Tidal flooding starts on the SOUTH
+side: the SE/SW grates are the lowest openings, so bay backflow
+surfaces at the VFW and parking lot first. Rain flooding starts on the
+NORTH side: the NE grate jets and John's side takes on water while the
+south side still drains. When John says water is "mainly on my side",
+recognize the rain pattern; "at the VFW/parking lot first" is the
+tidal pattern. Then check the gauge. The model treats the intersection
+as one level pool and cannot show either. Records:
+`assets/observations/2026-07-06/README.md` ("Drainage asymmetry"),
+`assets/observations/2026-12-28/e01/README.md`.
+
 ## The inbox
 
 John drops files for agents in `inbox/` (John, 2026-12-28): photos,

@@ -1,40 +1,36 @@
 # HANDOFF — Bay Ave Barnacle
 
-**Snapshot · 2026-12-28 09:15 EST · Production v0.10.6.** Start with the
+**Snapshot · 2026-12-28 09:40 EST · Production v0.10.6.** Start with the
 [merged audit](audits/2026-11-26-a1/02-merged-audit-sounding.md) for defects
 and BACKLOG OPEN LOOPS for decisions. Read PLAYBOOK first for field support.
 Everything below the two 2026-12-28 sections is carried forward from the
 2026-11-27 snapshot and was not re-verified on 2026-12-28.
 
-## 2026-12-28: flood in progress at snapshot time (outcome unrecorded)
+## 2026-12-28: flood in progress, live support running (e01)
 
-- A Coastal Flood product and a Flood Watch are active. Production calls
-  the 11:05 EST tide severe at 8.3 ft MLLW in the per-tide table (NWS surge
-  +3.2 ft); the water curve in the same forecast.json peaks at 7.41 ft MLLW.
-  Sandy Hook read 6.295 ft MLLW at 09:00 EST, rising (preliminary, pulled
-  09:06 EST).
-- Live support started 09:25 EST. Episode 2026-12-28-e01 is registered:
-  the owner saw street water up to the curb about 08:30, on his side of Bay
-  Ave only, with the bay 9.6 in below the SW grate. See the
-  [date record](assets/observations/2026-12-28/README.md), which also traces
-  the bad 08:24/08:30 gauge readings and the 08:38 hourly run that drew the
-  curve to +41.7 in. Crest, gauge archive, rain forcing, plots: PENDING.
-- Unreviewed finding: the 08:29 EST nowcast run (commit 6f1e9335c) used a
-  bay level of 4.899 ft NAVD88 marked "observed" (7.72 ft MLLW) and published
-  17.4 in on the street, SEVERE. NOAA's series, pulled 09:06 EST, shows
-  5.435–5.537 ft MLLW for 08:24–08:30. The run before it used the stale-gauge
-  fallback. The ntfy imminent stamp is 13:31:17Z, 99 s after that run
-  `[INFERRED]` that the run triggered it. 17.4 in remained the stored day max
-  at 09:03 EST. Cause unconfirmed; it matches the audit's gauge-anchor item.
-- December has no field record: alert state shows severe-tide calls for
-  2026-12-24 07:25 and 2026-12-25 08:18 EST and ntfy imminent stamps on
-  2026-12-15 and 2026-12-24. The newest observation folder is 2026-11-26.
+- Episode 2026-12-28-e01: [date record](assets/observations/2026-12-28/README.md).
+  Owner reports: street water about level with the curb on his (north) side
+  about 08:30, with the bay 9.6 in below the SW grate; about 09:30 both
+  sides flooded and water crossing Central on the VFW/parking-lot side.
+- Production calls the 11:05 EST tide severe at 8.3 ft MLLW (NWS product) in
+  the per-tide table, alerts and seven-day page. The widget and main-page
+  curve follow the observed surge (about +2.3 ft, near 7.4 ft). Unreconciled.
+- Bad Sandy Hook readings at 08:24 and 08:30 EST got through. The 08:29
+  nowcast published +17.4 in, the 08:38 hourly run drew the curve to +41.7 in,
+  and two alerts are stamped in that window. The +17.4 day max is rejected in
+  `data/nowcast_daymax_rejections.json` (owner approved); cutover unverified.
+  Owner screenshots: `assets/observations/2026-12-28/surfaces/`.
+- PENDING: crest and recession, gauge archive (Sandy Hook, Battery), rain
+  forcing, plots, cutover check, tide-gate state.
+- December before today has no field record (severe-tide calls 12-24 and
+  12-25, ntfy imminent stamps 12-15 and 12-24).
 
 ## 2026-12-28: owner inbox
 
 `inbox/` is John's drop folder. Only its README is tracked. Agents list it
 on startup and move each drop to its home (AGENTS.md "The inbox").
-It was empty at snapshot time.
+It was empty at snapshot time. AGENTS.md also gained "Site orientation"
+(corners, sides, which side floods first).
 
 ## Audit and operations
 
