@@ -12,7 +12,13 @@ Everything below the two 2026-12-28 sections is carried forward from the
   the 11:05 EST tide severe at 8.3 ft MLLW in the per-tide table (NWS surge
   +3.2 ft); the water curve in the same forecast.json peaks at 7.41 ft MLLW.
   Sandy Hook read 6.295 ft MLLW at 09:00 EST, rising (preliminary, pulled
-  09:06 EST). No owner report had been received at snapshot time.
+  09:06 EST).
+- Live support started 09:25 EST. Episode 2026-12-28-e01 is registered:
+  the owner saw street water up to the curb about 08:30, on his side of Bay
+  Ave only, with the bay 9.6 in below the SW grate. See the
+  [date record](assets/observations/2026-12-28/README.md), which also traces
+  the bad 08:24/08:30 gauge readings and the 08:38 hourly run that drew the
+  curve to +41.7 in. Crest, gauge archive, rain forcing, plots: PENDING.
 - Unreviewed finding: the 08:29 EST nowcast run (commit 6f1e9335c) used a
   bay level of 4.899 ft NAVD88 marked "observed" (7.72 ft MLLW) and published
   17.4 in on the street, SEVERE. NOAA's series, pulled 09:06 EST, shows
