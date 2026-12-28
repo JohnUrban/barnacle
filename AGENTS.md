@@ -173,7 +173,7 @@ corner, by landmark, or as "my side"; these are the same things:
 | Corner | Landmark | Side of Bay Ave |
 |---|---|---|
 | NE | John's house (342 Bay): "home grate", lawn step, porch | north, "my side" |
-| NW | across Central from the house (no landmark named yet) | north |
+| NW | "the evergreens": the house whose evergreens line the lot from its Central driveway around the corner and along Bay | north |
 | SE | the VFW ("VFW grate") | south, "the other side" |
 | SW | the parking lot, diagonal from the house | south |
 
